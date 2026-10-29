@@ -54,6 +54,7 @@ PRODUCT_PACKAGES += \
     libdapparamstorage_sp \
     libdeccfg_sp \
     libdlbdsservice_sp \
+    liboem_specific \
     libui_sp \
     vendor.dolby_sp.hardware.dmssp@2.0-impl \
     vendor.dolby_sp.hardware.dmssp@2.0 \
